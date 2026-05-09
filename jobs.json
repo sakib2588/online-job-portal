@@ -1,0 +1,7 @@
+[
+    { "id": 1, "title": "Junior Software Engineer", "company": "TechNova Ltd",     "location": "Dhaka" },
+    { "id": 2, "title": "Marketing Executive",      "company": "BrightAds",        "location": "Chattogram" },
+    { "id": 3, "title": "Financial Analyst",        "company": "CapitalOne BD",    "location": "Dhaka" },
+    { "id": 4, "title": "Frontend Developer",       "company": "PixelPerfect",     "location": "Sylhet" },
+    { "id": 5, "title": "Accounts Manager",         "company": "GreenLeaf Foods",  "location": "Khulna" }
+]
